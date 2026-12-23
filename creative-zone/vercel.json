@@ -1,0 +1,1 @@
+{"rewrites":[{"source":"/((?!art/|robots.txt).*)","destination":"/index.html"}]}
